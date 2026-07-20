@@ -1,0 +1,20 @@
+cat > .gitignore << 'EOF'
+# data
+
+dataset/images/
+dataset/reports/
+*.tgz
+*.csv
+*.npz
+
+# model weights
+model/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# env
+.env
